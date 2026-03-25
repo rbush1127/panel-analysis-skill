@@ -1,0 +1,22 @@
+{
+  "name": "panel-analysis-skill",
+  "version": "1.0.0",
+  "description": "AI-powered consumer research panel analysis — simulate focus groups with diverse customer segments using Claude",
+  "main": "run.js",
+  "scripts": {
+    "panel": "node run.js",
+    "dashboard": "vite",
+    "build": "vite build"
+  },
+  "keywords": ["claude", "consumer-research", "panel-analysis", "focus-group", "ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "dotenv": "^17.3.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^6.4.1"
+  }
+}

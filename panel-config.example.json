@@ -1,0 +1,45 @@
+{
+  "productContext": "A consumer app that provides personalized meal preparation and food readiness. Core benefits: having all your favorite foods prepared and ready, someone ready to serve you at a moment's notice, and you will look and feel amazing.",
+  "names": ["Presto", "Whisk", "PlateMate", "KitchenSync"],
+  "criteria": [
+    { "key": "emotional_warmth", "label": "Emotional Warmth" },
+    { "key": "trust_dependability", "label": "Trust / Dependability" },
+    { "key": "recall_24hr", "label": "24-Hour Recall" },
+    { "key": "intent_to_download", "label": "Intent to Download" },
+    { "key": "food_relevance", "label": "Food Relevance" },
+    { "key": "uniqueness", "label": "Uniqueness" },
+    { "key": "conversation_test", "label": "Conversation Test" },
+    { "key": "modern_appeal", "label": "Modern Appeal" }
+  ],
+  "archetypes": [
+    {
+      "id": "busy_parent",
+      "label": "Busy Parent",
+      "coreTraits": "Always short on time, relies heavily on phone for daily life management. #1 pain point is figuring out what to feed the family every day. Values convenience, reliability, and anything that reduces mental load.",
+      "variants": [
+        { "age": 32, "gender": "female", "detail": "single mom, one toddler, works as a nurse with rotating shifts" },
+        { "age": 36, "gender": "male", "detail": "married father of three, works in sales and coaches little league" },
+        { "age": 41, "gender": "female", "detail": "married, two kids, part-time accountant, handles all household meal planning" },
+        { "age": 29, "gender": "female", "detail": "new mom with a 1-year-old, on maternity leave, first-time parent" },
+        { "age": 38, "gender": "male", "detail": "divorced dad with 50/50 custody of two kids, works in construction management" }
+      ]
+    },
+    {
+      "id": "health_millennial",
+      "label": "Health-Focused Millennial",
+      "coreTraits": "Fitness-oriented, tracks macros, meal preps regularly. Early adopter of wellness apps, willing to pay for premium experiences. Values clean design and authenticity.",
+      "variants": [
+        { "age": 27, "gender": "female", "detail": "yoga instructor and part-time personal trainer, plant-based diet" },
+        { "age": 31, "gender": "male", "detail": "CrossFit enthusiast, software developer, tracks every macro" },
+        { "age": 28, "gender": "female", "detail": "registered dietitian, runs a small nutrition coaching business" },
+        { "age": 33, "gender": "male", "detail": "former college athlete, works in consulting, balances health with travel" },
+        { "age": 25, "gender": "female", "detail": "graduate student in public health, vegan, budget-conscious" }
+      ]
+    }
+  ],
+  "settings": {
+    "concurrency": 3,
+    "delayMs": 500,
+    "model": "claude-sonnet-4-20250514"
+  }
+}
